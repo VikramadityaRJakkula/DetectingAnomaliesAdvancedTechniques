@@ -1,0 +1,30 @@
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\Data.txt
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.exe
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.deps.json
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.runtimeconfig.json
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.pdb
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.AssemblyInfoInputs.cache
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.AssemblyInfo.cs
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.csproj.CoreCompileInputs.cache
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\refint\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.pdb
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.genruntimeconfig.cache
+C:\Users\vik\Desktop\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\ref\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\Data.txt
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.exe
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.deps.json
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.runtimeconfig.json
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\bin\Debug\net8.0\LOFAnomalyApp.pdb
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.AssemblyInfoInputs.cache
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.AssemblyInfo.cs
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.csproj.CoreCompileInputs.cache
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\refint\LOFAnomalyApp.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.pdb
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\LOFAnomalyApp.genruntimeconfig.cache
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\LOF\LOFAnomalyApp\LOFAnomalyApp\obj\Debug\net8.0\ref\LOFAnomalyApp.dll
