@@ -1,0 +1,14 @@
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\bin\Debug\net8.0\AutoencoderAnomalyDetection.exe
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\bin\Debug\net8.0\AutoencoderAnomalyDetection.deps.json
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\bin\Debug\net8.0\AutoencoderAnomalyDetection.runtimeconfig.json
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\bin\Debug\net8.0\AutoencoderAnomalyDetection.dll
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\bin\Debug\net8.0\AutoencoderAnomalyDetection.pdb
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.AssemblyInfoInputs.cache
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.AssemblyInfo.cs
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.csproj.CoreCompileInputs.cache
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.dll
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\refint\AutoencoderAnomalyDetection.dll
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.pdb
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\AutoencoderAnomalyDetection.genruntimeconfig.cache
+C:\Users\vik\Desktop\AutoencoderAnomalyDetectionSolution\AutoencoderAnomalyDetection\obj\Debug\net8.0\ref\AutoencoderAnomalyDetection.dll

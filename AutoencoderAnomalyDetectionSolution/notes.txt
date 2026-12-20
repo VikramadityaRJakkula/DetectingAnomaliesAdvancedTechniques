@@ -1,0 +1,36 @@
+Simple Autoencoder implementation from scratch (no external ML libraries)
+
+
+
+Reconstruction-error-based anomaly detection
+Automatic threshold calculation using:
+Mean reconstruction error
+Standard deviation
+Threshold = Mean + 2 × StdDev
+
+
+
+
+
+
+
+Console output showing:
+Sensor
+Status
+Reconstruction Error
+Predicted State (NORMAL/ANOMALY)
+Actual State
+
+
+
+
+
+
+How It Works
+Reads Data.txt.
+Encodes:
+Sensor IDs using one-hot encoding.
+Status (ON/OFF) as numeric values.
+Trains the autoencoder using rows labeled NORMAL.
+Computes reconstruction error for all records.
+Flags records with high reconstruction error as ANOMALY.
