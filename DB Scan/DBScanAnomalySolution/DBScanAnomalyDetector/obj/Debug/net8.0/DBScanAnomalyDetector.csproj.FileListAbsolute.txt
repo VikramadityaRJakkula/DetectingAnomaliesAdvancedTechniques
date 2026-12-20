@@ -1,0 +1,15 @@
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\bin\Debug\net8.0\Data.txt
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\bin\Debug\net8.0\DBScanAnomalyDetector.exe
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\bin\Debug\net8.0\DBScanAnomalyDetector.deps.json
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\bin\Debug\net8.0\DBScanAnomalyDetector.runtimeconfig.json
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\bin\Debug\net8.0\DBScanAnomalyDetector.dll
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\bin\Debug\net8.0\DBScanAnomalyDetector.pdb
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.AssemblyInfoInputs.cache
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.AssemblyInfo.cs
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.csproj.CoreCompileInputs.cache
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.dll
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\refint\DBScanAnomalyDetector.dll
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.pdb
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\DBScanAnomalyDetector.genruntimeconfig.cache
+C:\Users\vik\Desktop\DBScanAnomalySolution\DBScanAnomalyDetector\obj\Debug\net8.0\ref\DBScanAnomalyDetector.dll
