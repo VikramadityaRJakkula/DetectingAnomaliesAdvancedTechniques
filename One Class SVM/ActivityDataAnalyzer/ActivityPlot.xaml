@@ -1,0 +1,13 @@
+﻿<Page x:Class="ActivityDataAnalyzer.ActivityPlot"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+     Title="ActivityPlot" 
+      xmlns:telerikChart="clr-namespace:Telerik.Windows.Controls;assembly=Telerik.Windows.Controls.Charting"
+      xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation" Height="276" Width="658">
+
+    <Grid>
+        <telerik:RadChart Height="209" HorizontalAlignment="Left" Margin="37,67,0,0" Name="radChart1" VerticalAlignment="Top" Width="594" />
+    </Grid>
+</Page>

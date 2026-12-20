@@ -1,0 +1,8 @@
+﻿<Window x:Class="ActivityDataAnalyzer.ActivityVisualizer"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ActivityVisualizer" Height="510" Width="776" xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation">
+    <Grid Height="485" Width="754">
+        <telerik:RadChart Height="350" HorizontalAlignment="Left" Margin="48,47,0,0" Name="radChart1" VerticalAlignment="Top" Width="752" />
+    </Grid>
+</Window>
