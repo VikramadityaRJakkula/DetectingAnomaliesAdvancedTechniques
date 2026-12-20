@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema targetNamespace="generic" attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="Patterns">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element maxOccurs="unbounded" name="Pattern">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element maxOccurs="unbounded" name="Variation">
+                <xs:complexType>
+                  <xs:attribute name="Label" type="xs:string" use="required" />
+                  <xs:attribute name="Form" type="xs:string" use="required" />
+                  <xs:attribute name="Count" type="xs:unsignedShort" use="required" />
+                  <xs:attribute name="StartTimes" type="xs:string" use="required" />
+                  <xs:attribute name="Objective" type="xs:decimal" use="required" />
+                  <xs:attribute name="MinAcceptableObjective" type="xs:decimal" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="Label" type="xs:string" use="required" />
+            <xs:attribute name="Duration" type="xs:decimal" use="required" />
+            <xs:attribute name="StartTimes" type="xs:string" use="required" />
+            <xs:attribute name="Objective" type="xs:decimal" use="required" />
+            <xs:attribute name="TotalCount" type="xs:unsignedShort" use="required" />
+            <xs:attribute name="CoreSensorForm" type="xs:string" use="required" />
+            <xs:attribute name="Length" type="xs:unsignedByte" use="required" />
+            <xs:attribute name="NumOfVariations" type="xs:unsignedByte" use="required" />
+            <xs:attribute name="Consistency" type="xs:unsignedByte" use="required" />
+            <xs:attribute name="ID" type="xs:unsignedInt" use="required" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="ObjectiveType" type="xs:string" use="required" />
+      <xs:attribute name="SupportType" type="xs:string" use="required" />
+      <xs:attribute name="DistinctDiscoveredActivities" type="xs:unsignedByte" use="required" />
+      <xs:attribute name="TotalActivities" type="xs:unsignedShort" use="required" />
+      <xs:attribute name="TotalPatternCount" type="xs:unsignedShort" use="required" />
+      <xs:attribute name="TotalPruneCount" type="xs:unsignedShort" use="required" />
+      <xs:attribute name="IrrelevantPatternsCount" type="xs:unsignedByte" use="required" />
+      <xs:attribute name="VariationConsistency" type="xs:decimal" use="required" />
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

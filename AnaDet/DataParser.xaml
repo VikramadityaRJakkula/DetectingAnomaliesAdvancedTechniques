@@ -1,0 +1,8 @@
+﻿<Window x:Class="AnaDet.DataParser"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="DataParser" Height="767" Width="617">
+    <Grid>
+        
+    </Grid>
+</Window>

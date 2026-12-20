@@ -1,0 +1,12 @@
+@RELATION pattern
+@attribute patternfrequency numeric
+@attribute class {normal}
+@data
+23,normal
+82,normal
+34,normal
+54,normal
+66,normal
+89,normal
+78,normal
+67,normal

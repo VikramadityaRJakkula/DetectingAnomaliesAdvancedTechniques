@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<Patterns ObjectiveType="MDL" SupportType="Multiple" DistinctDiscoveredActivities="8" TotalActivities="7765" TotalPatternCount="7765" TotalPruneCount="1372" IrrelevantPatternsCount="1" VariationConsistency="0.72">
+ <Pattern Label="NoAnnotation" Duration="0.00" StartTimes="09:00:00-14:40:00" Objective="0.73" TotalCount="23" CoreSensorForm="M014" Length="1" NumOfVariations="1" Consistency="1" ID="35287174">
+  <Variation Label="NoAnnotation" Form="M014" Count="23" StartTimes="09:00:00-14:40:00" Objective="0.5" MinAcceptableObjective="0.3" /> 
+  </Pattern>
+<Pattern Label="Meal_Preparation" Duration="0.82" StartTimes="08:52:00-14:36:00" Objective="0.79" TotalCount="832" CoreSensorForm="M015" Length="1" NumOfVariations="8" Consistency="1" ID="44419000">
+  <Variation Label="Meal_Preparation" Form="M015-M002-M015" Count="56" StartTimes="09:16:00-14:56:00" Objective="0.02929687" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M002-M015-M003" Count="82" StartTimes="08:12:00-14:24:00" Objective="0.04107481" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M015-M003-M015" Count="340" StartTimes="09:20:00-14:56:00" Objective="0.190696" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M003-M015-M001" Count="54" StartTimes="14:56:00" Objective="0.02855114" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M001-M015-M003" Count="66" StartTimes="08:28:00-15:00:00" Objective="0.03299006" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M015-M001-M015" Count="89" StartTimes="15:32:00-20:00:00" Objective="0.04550663" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M002-M001-M015" Count="78" StartTimes="08:20:00-14:08:00-21:04:00" Objective="0.03842329" MinAcceptableObjective="0.03333333" /> 
+  <Variation Label="Meal_Preparation" Form="M003-M015-M002" Count="67" StartTimes="07:56:00-14:00:00" Objective="0.03785511" MinAcceptableObjective="0.03333333" /> 
+</Pattern>
+</Patterns>
