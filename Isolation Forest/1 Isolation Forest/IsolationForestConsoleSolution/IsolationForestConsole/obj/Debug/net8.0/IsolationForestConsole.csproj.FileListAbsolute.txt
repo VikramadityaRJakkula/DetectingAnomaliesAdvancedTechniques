@@ -1,0 +1,28 @@
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.exe
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.deps.json
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.runtimeconfig.json
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.dll
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.pdb
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.AssemblyInfoInputs.cache
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.AssemblyInfo.cs
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.csproj.CoreCompileInputs.cache
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.dll
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\refint\IsolationForestConsole.dll
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.pdb
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.genruntimeconfig.cache
+C:\Users\vik\Desktop\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\ref\IsolationForestConsole.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.exe
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.deps.json
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.runtimeconfig.json
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\bin\Debug\net8.0\IsolationForestConsole.pdb
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.AssemblyInfoInputs.cache
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.AssemblyInfo.cs
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.csproj.CoreCompileInputs.cache
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\refint\IsolationForestConsole.dll
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.pdb
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\IsolationForestConsole.genruntimeconfig.cache
+C:\Users\vik\Desktop\[Research] Smart Home Code\[Research] Smart Home Code\[Research] Smart Home Code\Isolation Forest\1 Isolation Forest\IsolationForestConsoleSolution\IsolationForestConsole\obj\Debug\net8.0\ref\IsolationForestConsole.dll
