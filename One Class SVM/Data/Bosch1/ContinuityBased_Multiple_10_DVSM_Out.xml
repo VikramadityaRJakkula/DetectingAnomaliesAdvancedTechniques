@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patterns ObjectiveType="MDL" SupportType="Multiple" DistinctDiscoveredActivities="9" TotalActivities="6914" TotalPatternCount="6914" TotalPruneCount="1701" IrrelevantPatternsCount="3" VariationConsistency="0.79">
+  <Pattern Label="Meal_Preparation" Duration="0.00" StartTimes="10:28:00-14:52:00" Objective="0.73" TotalCount="7" CoreSensorForm="M014" Length="1" NumOfVariations="1" Consistency="1" ID="40869743">
+    <Variation Label="Meal_Preparation" Form="M014" Count="7" StartTimes="10:28:00-14:52:00" Objective="0.5" MinAcceptableObjective="0.3" />
+  </Pattern>
+  <Pattern Label="Sleeping_in_Bed" Duration="0.00" StartTimes="07:48:00-22:00:00" Objective="0.73" TotalCount="79" CoreSensorForm="M012" Length="1" NumOfVariations="1" Consistency="1" ID="42614420">
+    <Variation Label="Sleeping_in_Bed" Form="M012" Count="79" StartTimes="07:48:00-22:00:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Sleeping_Not_in_Bed" Duration="11.34" StartTimes="08:40:00-14:44:00" Objective="0.80" TotalCount="928" CoreSensorForm="M017-M018-M009" Length="3" NumOfVariations="18" Consistency="0.3888889" ID="65192075">
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M018-M007-M015" Count="58" StartTimes="09:04:00-15:16:00-19:44:00" Objective="0.02437017" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Meal_Preparation" Form="M015-M007-M017-M018" Count="34" StartTimes="10:16:00-15:40:00" Objective="0.01591577" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M018-M017" Count="61" StartTimes="08:04:00-15:16:00" Objective="0.02048509" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M018-M017-M018" Count="107" StartTimes="08:24:00-14:20:00" Objective="0.03592339" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M007-M017-M018-M017" Count="64" StartTimes="08:44:00-14:36:00" Objective="0.02348596" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Eating" Form="M017-M009-M017-M009" Count="57" StartTimes="08:36:00-14:04:00" Objective="0.02607738" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Personal_Hygiene" Form="M017-M018-M004-M018" Count="46" StartTimes="08:16:00-14:08:00" Objective="0.0139433" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Personal_Hygiene" Form="M018-M004-M018-M017" Count="39" StartTimes="08:24:00-15:16:00" Objective="0.01502476" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Eating" Form="M017-M009-M017-M018" Count="54" StartTimes="08:48:00-14:28:00-20:20:00" Objective="0.023656" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Eating" Form="M018-M017-M009-M017" Count="64" StartTimes="09:08:00-14:28:00-20:00:00" Objective="0.0282947" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M018-M007" Count="42" StartTimes="14:44:00" Objective="0.01422314" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Meal_Preparation" Form="M003-M007-M017-M018" Count="43" StartTimes="08:24:00-14:12:00" Objective="0.01878605" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Eating" Form="M009-M017-M018-M017" Count="49" StartTimes="08:40:00-14:20:00-19:52:00" Objective="0.02009876" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Eating" Form="M009-M017-M009-M017" Count="47" StartTimes="08:32:00-13:32:00" Objective="0.0215475" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M018-M009-M017" Count="37" StartTimes="09:12:00-14:04:00-21:00:00" Objective="0.01406573" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M018-M017-M009" Count="51" StartTimes="09:12:00-14:00:00" Objective="0.01847317" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Personal_Hygiene" Form="M018-M017-M018-M004" Count="45" StartTimes="08:28:00-14:32:00-20:52:00" Objective="0.01395788" MinAcceptableObjective="0.01428572" />
+    <Variation Label="Eating" Form="M009-M017-M009-M018" Count="30" StartTimes="08:52:00-14:36:00" Objective="0.01403852" MinAcceptableObjective="0.01428572" />
+  </Pattern>
+  <Pattern Label="Eating" Duration="3.40" StartTimes="09:16:00-16:04:00-19:48:00" Objective="0.73" TotalCount="72" CoreSensorForm="M017-M007-M009" Length="3" NumOfVariations="5" Consistency="0.6" ID="10818254">
+    <Variation Label="NoAnnotation" Form="M017-M007-D031-M015" Count="6" StartTimes="16:56:00-20:12:00" Objective="0.03571429" MinAcceptableObjective="0.04285715" />
+    <Variation Label="Meal_Preparation" Form="M017-M009-M017-M007" Count="22" StartTimes="15:08:00" Objective="0.1246693" MinAcceptableObjective="0.04285715" />
+    <Variation Label="Eating" Form="M007-M017-M009-M017" Count="30" StartTimes="08:48:00-14:04:00" Objective="0.1736111" MinAcceptableObjective="0.04285715" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M009-M017-M007-D031" Count="8" StartTimes="16:56:00-21:00:00" Objective="0.04166667" MinAcceptableObjective="0.04285715" />
+    <Variation Label="NoAnnotation" Form="D031-M007-M018-M017" Count="6" StartTimes="20:24:00" Objective="0.03571429" MinAcceptableObjective="0.04285715" />
+  </Pattern>
+  <Pattern Label="Meal_Preparation" Duration="0.50" StartTimes="08:20:00-15:08:00" Objective="0.90" TotalCount="1205" CoreSensorForm="M015-M003-D029" Length="3" NumOfVariations="22" Consistency="0.9545454" ID="38600745">
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M007" Count="52" StartTimes="08:44:00-14:28:00" Objective="0.02009274" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M007-M015-M003-M015" Count="88" StartTimes="08:12:00-14:40:00" Objective="0.03387429" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-D029-M015" Count="70" StartTimes="08:44:00-14:44:00" Objective="0.02704791" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-D029-M003" Count="28" StartTimes="09:36:00-16:08:00" Objective="0.01081917" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-D029" Count="63" StartTimes="15:24:00-21:32:00" Objective="0.02408552" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-D029-M015-M003" Count="70" StartTimes="15:00:00" Objective="0.02704791" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M003-M015" Count="115" StartTimes="08:12:00-15:52:00" Objective="0.04408166" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="D029-M015-M003-M015" Count="51" StartTimes="14:44:00" Objective="0.01970634" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="D029-M003-M015-M003" Count="35" StartTimes="08:12:00-14:40:00" Objective="0.01352396" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M015-M003" Count="41" StartTimes="07:36:00-15:20:00" Objective="0.01423236" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M001-M015" Count="28" StartTimes="15:28:00-21:04:00" Objective="0.01036837" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M003" Count="104" StartTimes="15:20:00" Objective="0.03999227" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M007-M017" Count="37" StartTimes="07:36:00-14:04:00" Objective="0.01403916" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M001" Count="51" StartTimes="08:32:00-15:32:00" Objective="0.01880474" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M003-D029" Count="34" StartTimes="14:48:00" Objective="0.01313756" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-D029-M003" Count="61" StartTimes="15:08:00" Objective="0.02344153" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M018-M007-M015-M003" Count="80" StartTimes="08:08:00-15:20:00" Objective="0.02945646" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M015-D029-M003-M015" Count="60" StartTimes="14:16:00" Objective="0.02299072" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M007-M015-M003" Count="35" StartTimes="07:08:00-14:16:00" Objective="0.01294436" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M003-M015" Count="31" StartTimes="15:12:00" Objective="0.01133436" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M003-M007" Count="33" StartTimes="08:12:00-13:56:00" Objective="0.01275116" MinAcceptableObjective="0.01153846" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M007-M017" Count="38" StartTimes="09:36:00-14:56:00" Objective="0.01468315" MinAcceptableObjective="0.01153846" />
+  </Pattern>
+  <Pattern Label="Meal_Preparation" Duration="0.46" StartTimes="07:00:00-14:40:00" Objective="0.76" TotalCount="336" CoreSensorForm="M001" Length="1" NumOfVariations="2" Consistency="1" ID="59311937">
+    <Variation Label="Meal_Preparation" Form="M001-M003-M001-M003" Count="168" StartTimes="14:16:00" Objective="0.25" MinAcceptableObjective="0.15" />
+    <Variation Label="Meal_Preparation" Form="M003-M001-M003-M001" Count="168" StartTimes="14:16:00" Objective="0.25" MinAcceptableObjective="0.15" />
+  </Pattern>
+  <Pattern Label="Personal_Hygiene" Duration="2.63" StartTimes="07:24:00" Objective="0.70" TotalCount="191" CoreSensorForm="M004" Length="1" NumOfVariations="5" Consistency="1" ID="51791499">
+    <Variation Label="Personal_Hygiene" Form="D032-M004-D032-M004" Count="34" StartTimes="07:12:00-21:40:00" Objective="0.08747819" MinAcceptableObjective="0.06" />
+    <Variation Label="Personal_Hygiene" Form="M018-M004-M018-M004" Count="51" StartTimes="07:28:00" Objective="0.08022106" MinAcceptableObjective="0.06" />
+    <Variation Label="Personal_Hygiene" Form="M018-M004-D032-M004" Count="23" StartTimes="07:08:00-21:24:00" Objective="0.04986288" MinAcceptableObjective="0.06" />
+    <Variation Label="Personal_Hygiene" Form="M004-D032-M004-D032" Count="34" StartTimes="07:04:00" Objective="0.08518761" MinAcceptableObjective="0.06" />
+    <Variation Label="Personal_Hygiene" Form="M004-M018-M004-M018" Count="49" StartTimes="07:12:00-15:12:00" Objective="0.08745637" MinAcceptableObjective="0.06" />
+  </Pattern>
+  <Pattern Label="Eating" Duration="2.41" StartTimes="14:52:00" Objective="0.73" TotalCount="78" CoreSensorForm="M009-M002-M007-M017" Length="4" NumOfVariations="20" Consistency="0.85" ID="48916090">
+    <Variation Label="NoAnnotation" Form="M009-M002-M009-M007" Count="2" StartTimes="15:04:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M012-M018-M009-M007" Count="3" StartTimes="12:52:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="Eating" Form="M009-M017-M009-M007" Count="9" StartTimes="14:20:00-20:40:00" Objective="0.05769231" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M002-M017-M009-M002" Count="2" StartTimes="15:04:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="Enter_Home" Form="M006-M007-M009-M017" Count="3" StartTimes="09:44:00-17:08:00" Objective="0.01655983" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M009-M017-M007-M009" Count="3" StartTimes="15:08:00" Objective="0.01923077" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M002-M009-M002-M009" Count="6" StartTimes="15:00:00" Objective="0.0357906" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M017-M002-M017-M009" Count="5" StartTimes="15:04:00" Objective="0.02635328" MinAcceptableObjective="0.015" />
+    <Variation Label="Enter_Home" Form="M006-M007-M017-M009" Count="11" StartTimes="09:20:00-14:40:00-19:24:00" Objective="0.07051282" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M017-M009-M002-M017" Count="2" StartTimes="15:04:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M006-M009-M017-M009" Count="2" StartTimes="14:56:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="Eating" Form="M009-D030-M009-M017" Count="2" StartTimes="14:24:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="Eating" Form="M003-M007-M017-M009" Count="8" StartTimes="07:04:00-12:56:00" Objective="0.05128205" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M009-M007-M015-M009" Count="2" StartTimes="08:56:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M007-M017-M009-M007" Count="4" StartTimes="08:56:00" Objective="0.02564103" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M009-M017-M007-D030" Count="4" StartTimes="14:52:00" Objective="0.01851852" MinAcceptableObjective="0.015" />
+    <Variation Label="Meal_Preparation" Form="M007-M009-M017-M009" Count="3" StartTimes="12:00:00-21:04:00" Objective="0.01923077" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M002-M009-M017-M002" Count="2" StartTimes="15:00:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M009-M002-M009-M017" Count="2" StartTimes="15:00:00" Objective="0.01282051" MinAcceptableObjective="0.015" />
+    <Variation Label="NoAnnotation" Form="M018-M009-M007-M003" Count="3" StartTimes="22:08:00" Objective="0.01388889" MinAcceptableObjective="0.015" />
+  </Pattern>
+  <Pattern Label="Bathing" Duration="3.23" StartTimes="06:44:00-14:32:00" Objective="0.70" TotalCount="55" CoreSensorForm="M005-M004" Length="2" NumOfVariations="3" Consistency="0.6666667" ID="53740413">
+    <Variation Label="Bathing" Form="M005-M004-M005-M004" Count="20" StartTimes="14:12:00" Objective="0.1560606" MinAcceptableObjective="0.1" />
+    <Variation Label="Bathing" Form="M004-M005-M004-M005" Count="19" StartTimes="14:08:00" Objective="0.1643939" MinAcceptableObjective="0.1" />
+    <Variation Label="Personal_Hygiene" Form="M004-M005-M004-M018" Count="16" StartTimes="07:12:00-14:32:00-21:44:00" Objective="0.09848484" MinAcceptableObjective="0.1" />
+  </Pattern>
+  <Pattern Label="Meal_Preparation" Duration="1.74" StartTimes="08:44:00-14:44:00" Objective="0.99" TotalCount="1342" CoreSensorForm="M015-M002-M001" Length="3" NumOfVariations="59" Consistency="0.9830508" ID="37296927">
+    <Variation Label="Meal_Preparation" Form="M015-M002-M015-M003-M015" Count="47" StartTimes="08:48:00-14:56:00" Objective="0.01638526" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M002-M015" Count="33" StartTimes="09:00:00-14:52:00" Objective="0.01164216" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M002-M015-M003-M015" Count="16" StartTimes="11:40:00-13:04:00" Objective="0.005809731" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M001-M002-M001" Count="19" StartTimes="07:12:00-15:44:00" Objective="0.006581336" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M001-M015-M001" Count="18" StartTimes="07:40:00-14:56:00" Objective="0.006354393" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M001-M015-M002" Count="34" StartTimes="07:00:00-16:08:00" Objective="0.01175563" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M015-M001-M002" Count="19" StartTimes="07:12:00-15:44:00" Objective="0.006490559" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M002-M015-M002-M015" Count="17" StartTimes="09:52:00-14:44:00" Objective="0.00609341" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M001-M015" Count="31" StartTimes="07:16:00-15:40:00-21:16:00" Objective="0.01046205" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M015-M003-M015" Count="21" StartTimes="15:20:00" Objective="0.007307553" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M002-M001-M015" Count="11" StartTimes="11:36:00-14:16:00" Objective="0.00399419" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M002-M001-M015" Count="43" StartTimes="07:24:00" Objective="0.01338962" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M015-M002-M015-M003" Count="23" StartTimes="09:52:00-16:56:00" Objective="0.007905168" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M015-M001-M015" Count="36" StartTimes="07:20:00-16:08:00" Objective="0.01043936" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M001-M015-M003" Count="32" StartTimes="08:24:00-15:56:00" Objective="0.01108615" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M015-M002-M001" Count="16" StartTimes="07:00:00" Objective="0.005083515" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M001-M015-M001" Count="43" StartTimes="07:28:00-15:44:00" Objective="0.01561365" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M015-M001-M015" Count="55" StartTimes="07:20:00-15:24:00" Objective="0.01990287" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M015-M002-M015" Count="20" StartTimes="15:20:00" Objective="0.007262164" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M002-M015-M003" Count="11" StartTimes="11:52:00-12:52:00" Objective="0.00399419" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M001-M002" Count="21" StartTimes="14:36:00" Objective="0.007625272" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M002-M015-M002" Count="13" StartTimes="13:52:00" Objective="0.004720407" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M002-M001-M002" Count="12" StartTimes="14:20:00" Objective="0.003948802" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M002-M001-M015-M001" Count="21" StartTimes="09:28:00-15:40:00" Objective="0.006944444" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M015-M002-M015" Count="15" StartTimes="06:52:00-13:12:00" Objective="0.005446623" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M002-M001-M002" Count="16" StartTimes="16:20:00" Objective="0.005809731" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M002-M015-M003-M007" Count="13" StartTimes="10:52:00" Objective="0.004720407" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M015-M002-M001-M015" Count="13" StartTimes="17:08:00-20:52:00" Objective="0.004448075" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M001-M003-M001-M015" Count="49" StartTimes="14:20:00" Objective="0.0177923" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M002-M015-M003" Count="14" StartTimes="15:04:00" Objective="0.004947349" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M002-M001-M002-M003" Count="15" StartTimes="11:48:00" Objective="0.004538853" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M002-M001-M015" Count="19" StartTimes="07:40:00-16:52:00" Objective="0.005991285" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M015-M003-M015" Count="24" StartTimes="10:44:00-16:08:00" Objective="0.007663096" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M001-M003-M015-M001" Count="18" StartTimes="14:08:00" Objective="0.006535948" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M003-M001-M015-M003" Count="51" StartTimes="14:20:00" Objective="0.01851852" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M003-M015-M001-M003" Count="22" StartTimes="14:04:00" Objective="0.00798838" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M001-M002-M001" Count="22" StartTimes="08:44:00-16:12:00" Objective="0.007103304" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M003-M001-M003-M015" Count="14" StartTimes="14:04:00" Objective="0.005083515" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M003-M001-M003" Count="40" StartTimes="14:16:00" Objective="0.01452433" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M001-M003-M001-M003" Count="30" StartTimes="14:08:00" Objective="0.01089325" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M001-M003-M001" Count="42" StartTimes="14:20:00" Objective="0.01525054" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M015-M003-M007-M017" Count="14" StartTimes="11:48:00-15:28:00" Objective="0.005083515" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M002-M001-M002" Count="18" StartTimes="10:28:00" Objective="0.00617284" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M007-M015-M003-M015-M002" Count="26" StartTimes="08:32:00-16:04:00" Objective="0.009440813" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M001-M003-M001" Count="22" StartTimes="14:04:00" Objective="0.00798838" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M001-M015-M003-M001" Count="39" StartTimes="14:20:00" Objective="0.01416122" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M002-M015-M003" Count="14" StartTimes="09:52:00-14:08:00" Objective="0.004947349" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Leave_Home" Form="M002-M015-M003-M015-M006" Count="18" StartTimes="07:28:00-22:12:00" Objective="0.006535948" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M015-M003-M015-M007" Count="15" StartTimes="10:44:00-13:44:00" Objective="0.004970044" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M007-M015-M003-M015-M001" Count="27" StartTimes="07:56:00-15:40:00" Objective="0.009259259" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M002-M001-M015-M002" Count="12" StartTimes="07:32:00-12:28:00" Objective="0.004062273" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M001-M015-M001-M003" Count="13" StartTimes="13:56:00" Objective="0.004720407" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M007-M015-M003-M002-M001" Count="11" StartTimes="11:36:00-15:04:00" Objective="0.00399419" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M015-M002-M001-M015-M001" Count="16" StartTimes="07:00:00-14:08:00" Objective="0.005038126" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M003-M001-M015-M001-M015" Count="14" StartTimes="07:16:00-14:44:00" Objective="0.004856572" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M003-M001-M015-M001" Count="12" StartTimes="14:12:00" Objective="0.004357298" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M001-M003-M001" Count="17" StartTimes="14:16:00" Objective="0.00617284" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M002-M001-M002-M003-M015" Count="14" StartTimes="11:44:00-21:12:00" Objective="0.00462963" MinAcceptableObjective="0.004838709" />
+    <Variation Label="Meal_Preparation" Form="M001-M002-M003-M015-M007" Count="11" StartTimes="11:48:00-22:08:00" Objective="0.00399419" MinAcceptableObjective="0.004838709" />
+  </Pattern>
+  <Pattern Label="Meal_Preparation" Duration="8.39" StartTimes="08:52:00-15:16:00" Objective="0.76" TotalCount="330" CoreSensorForm="M017-M009-M007" Length="3" NumOfVariations="23" Consistency="0.5217391" ID="33583636">
+    <Variation Label="Meal_Preparation" Form="M017-M009-M017-M007-M015" Count="26" StartTimes="09:20:00-13:56:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M009-M017-M007-M015-M003" Count="11" StartTimes="15:24:00-21:24:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M007-M017-M009-M017-M018" Count="12" StartTimes="15:52:00-21:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M009-M017-M009-M007-M015" Count="8" StartTimes="10:20:00-20:40:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M017-M009-M017-M018-M007" Count="29" StartTimes="08:52:00-20:32:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M007-M017-M009-M018-M017" Count="28" StartTimes="17:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M017-M009-M007-M015-M003" Count="17" StartTimes="08:44:00-21:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M009-M017-M007" Count="18" StartTimes="14:00:00-20:32:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M007-M017-M009-M017-M009" Count="29" StartTimes="08:52:00-14:12:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M009-M017-M009-M018-M007" Count="13" StartTimes="09:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="M006-M007-M017-M009-M017" Count="15" StartTimes="09:20:00-14:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M007-M017-M009" Count="17" StartTimes="15:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M009-M018-M017-M007" Count="9" StartTimes="13:48:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M007-M017-M018-M017-M009" Count="17" StartTimes="09:20:00-12:08:00-18:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M007-M018-M017-M009-M017" Count="8" StartTimes="08:52:00-20:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M007-M009-M017" Count="7" StartTimes="07:00:00-12:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="D030-M015-M007-M017-M009" Count="11" StartTimes="08:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M015-M007-M017-M009-M017" Count="11" StartTimes="08:12:00-14:28:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M017-M009-M018-M007-M006" Count="7" StartTimes="07:32:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M007-M017-M009" Count="7" StartTimes="09:04:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M009-M017-M009-M017-M007" Count="9" StartTimes="09:28:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M007-M017-M009-M007-M015" Count="13" StartTimes="08:56:00-14:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M017-M009-M007-M015-M009" Count="8" StartTimes="08:56:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Eating" Duration="9.73" StartTimes="09:08:00-14:28:00" Objective="0.76" TotalCount="316" CoreSensorForm="M009-M017" Length="2" NumOfVariations="3" Consistency="1" ID="687191">
+    <Variation Label="Eating" Form="M009-M017-M009-M017-M018" Count="59" StartTimes="09:00:00-13:52:00-19:12:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M009-M017-M009-M017-M009" Count="118" StartTimes="09:08:00-14:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M017-M009-M017-M009-M017" Count="139" StartTimes="09:08:00-14:12:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Sleeping_Not_in_Bed" Duration="16.84" StartTimes="09:04:00-14:48:00" Objective="0.78" TotalCount="608" CoreSensorForm="M007-M017-M018" Length="3" NumOfVariations="15" Consistency="0.5333334" ID="30923613">
+    <Variation Label="Sleeping_Not_in_Bed" Form="M003-M007-M017-M018-M017" Count="39" StartTimes="08:12:00-13:56:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M007-M017-M018-M017-M018" Count="56" StartTimes="08:48:00-15:44:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M017-M018-M007-M015-M006" Count="29" StartTimes="08:48:00-14:04:00-20:24:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M018-M017-M018-M007" Count="39" StartTimes="10:12:00-14:44:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M018-M007-M015" Count="61" StartTimes="09:04:00-15:36:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M007-M017-M018" Count="34" StartTimes="07:24:00-14:44:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M017-M018-M017-M018-M017" Count="44" StartTimes="07:52:00-14:12:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M017-M018-M007-M015-M003" Count="56" StartTimes="08:40:00-16:04:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M007-M015-M003" Count="28" StartTimes="07:16:00-14:24:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M018-M017-M018" Count="40" StartTimes="08:04:00-14:32:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M015-M007-M017-M018-M017" Count="38" StartTimes="10:24:00-15:36:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M018-M017-M009-M017-M018" Count="37" StartTimes="09:04:00-15:44:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Eating" Form="M018-M017-M018-M017-M009" Count="31" StartTimes="08:44:00-14:36:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M017-M018-M017-M018-M004" Count="48" StartTimes="09:04:00-13:56:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M007-M017-M018" Count="28" StartTimes="10:20:00-15:00:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Leave_Home" Duration="20.42" StartTimes="09:08:00-15:04:00" Objective="0.79" TotalCount="418" CoreSensorForm="M015-M006-D030" Length="3" NumOfVariations="17" Consistency="0.6470588" ID="13062350">
+    <Variation Label="Leave_Home" Form="M018-M007-M015-M006-D030" Count="41" StartTimes="09:48:00-13:52:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M015-M006-D030-M006-M015" Count="14" StartTimes="15:16:00-22:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="D030-M006-M015-M007-M017" Count="22" StartTimes="13:04:00-21:36:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M015-M006-D030-M006-D030" Count="54" StartTimes="09:12:00-13:32:00-20:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M007-M015-M006-D030-M006" Count="48" StartTimes="10:08:00-13:20:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="M006-D030-M006-D030-M015" Count="23" StartTimes="14:24:00-21:12:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="D030-M006-D030-M006-M015" Count="18" StartTimes="14:12:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M006-D030-M006-M015-M006" Count="19" StartTimes="09:24:00-15:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M006-D030-M006-D030-M006" Count="32" StartTimes="08:52:00-14:16:00-19:44:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="D030-M006-M015-M006-D030" Count="27" StartTimes="09:24:00-14:44:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Leave_Home" Form="M006-D030-M006-M015-M007" Count="24" StartTimes="07:32:00-12:52:00-21:40:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="M006-M015-M006-D030-M006" Count="17" StartTimes="16:04:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="M015-M006-D030-M006-M003" Count="13" StartTimes="11:48:00-16:52:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M015-M006-D030-M015-M007" Count="20" StartTimes="08:24:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="M006-M015-M006-D030-M015" Count="18" StartTimes="08:56:00-16:24:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M006-D030-M015-M007-M017" Count="15" StartTimes="08:32:00-17:20:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Enter_Home" Form="M006-D030-M015-M006-M007" Count="13" StartTimes="13:24:00-19:36:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Enter_Home" Duration="0.54" StartTimes="15:24:00-20:16:00" Objective="0.74" TotalCount="39" CoreSensorForm="M009-M007-M015-M006" Length="4" NumOfVariations="2" Consistency="0.5" ID="43844556">
+    <Variation Label="Leave_Home" Form="M009-M018-M007-M015-M006" Count="16" StartTimes="09:40:00-13:08:00" Objective="0.02909091" MinAcceptableObjective="0.005769229" />
+    <Variation Label="Enter_Home" Form="M006-M015-M007-M017-M009" Count="23" StartTimes="15:00:00" Objective="0.04181818" MinAcceptableObjective="0.005769229" />
+  </Pattern>
+  <Pattern Label="Meal_Preparation" Duration="2.63" StartTimes="08:52:00-14:40:00" Objective="0.76" TotalCount="327" CoreSensorForm="M018-M007-M015-M003" Length="4" NumOfVariations="16" Consistency="0.8125" ID="17059405">
+    <Variation Label="Meal_Preparation" Form="M009-M017-M018-M007-M015" Count="34" StartTimes="09:04:00-21:04:00" Objective="0.04940749" MinAcceptableObjective="0.01875" />
+    <Variation Label="NoAnnotation" Form="M015-M007-M017-M009-M018" Count="17" StartTimes="08:44:00-14:04:00" Objective="0.02331804" MinAcceptableObjective="0.01875" />
+    <Variation Label="Personal_Hygiene" Form="M018-M004-M018-M007-M015" Count="19" StartTimes="10:12:00-16:56:00-21:00:00" Objective="0.02137487" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M018-M007-M015-M003-D027" Count="16" StartTimes="06:52:00-20:52:00" Objective="0.02360474" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M015-M007-M018-M007-M015" Count="14" StartTimes="08:20:00-21:00:00" Objective="0.02140673" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M018-M007-M015-M003-M015" Count="68" StartTimes="08:08:00-15:16:00" Objective="0.1002007" MinAcceptableObjective="0.01875" />
+    <Variation Label="Personal_Hygiene" Form="M004-M018-M007-M015-M003" Count="20" StartTimes="10:12:00-14:20:00" Objective="0.02672656" MinAcceptableObjective="0.01875" />
+    <Variation Label="Sleeping_Not_in_Bed" Form="M015-M007-M018-M017-M009" Count="15" StartTimes="08:52:00-12:36:00" Objective="0.02178899" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M007-M015-M018" Count="12" StartTimes="10:40:00-17:04:00" Objective="0.01834862" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M003-M015-M007-M018-M007" Count="19" StartTimes="08:20:00" Objective="0.02905199" MinAcceptableObjective="0.01875" />
+    <Variation Label="NoAnnotation" Form="M017-M009-M018-M007-M015" Count="13" StartTimes="09:40:00-13:12:00" Objective="0.01873089" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M015-M007-M018" Count="17" StartTimes="07:40:00" Objective="0.02599388" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M007-M018-M007-M015-M003" Count="14" StartTimes="06:52:00" Objective="0.02140673" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M015-M003-M007-M018-M007" Count="15" StartTimes="06:52:00-16:16:00" Objective="0.02293578" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M001-M015-M003-M007-M018" Count="19" StartTimes="06:48:00-14:28:00" Objective="0.02599388" MinAcceptableObjective="0.01875" />
+    <Variation Label="Meal_Preparation" Form="M018-M007-M015-M003-M002" Count="15" StartTimes="11:04:00-17:08:00" Objective="0.02293578" MinAcceptableObjective="0.01875" />
+  </Pattern>
+  <Pattern Label="Personal_Hygiene" Duration="4.93" StartTimes="08:12:00-15:20:00-19:56:00" Objective="0.69" TotalCount="176" CoreSensorForm="M018-M004" Length="2" NumOfVariations="7" Consistency="1" ID="33502326">
+    <Variation Label="Personal_Hygiene" Form="M018-M004-M018-M004-M018" Count="37" StartTimes="07:36:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M018-M017-M018-M004-M018" Count="35" StartTimes="08:32:00-14:20:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M004-M018-M004-M018-M017" Count="26" StartTimes="07:08:00-16:32:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M017-M018-M004-M018-M004" Count="18" StartTimes="07:32:00-12:40:00-21:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M004-D032-M004-M018-M004" Count="19" StartTimes="08:16:00-16:28:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M018-M004-M018-M017-M009" Count="21" StartTimes="15:40:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="D032-M004-M018-M004-M018" Count="20" StartTimes="08:24:00-16:28:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Personal_Hygiene" Duration="2.64" StartTimes="07:28:00-14:56:00" Objective="0.73" TotalCount="110" CoreSensorForm="M004-D032" Length="2" NumOfVariations="3" Consistency="0.6666667" ID="62258301">
+    <Variation Label="Bathing" Form="M004-M005-M004-M005-M004" Count="22" StartTimes="14:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="M004-D032-M004-D032-M004" Count="51" StartTimes="07:16:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="Personal_Hygiene" Form="D032-M004-D032-M004-M018" Count="37" StartTimes="07:28:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="NoAnnotation" Duration="0.51" StartTimes="15:00:00" Objective="0.72" TotalCount="36" CoreSensorForm="M017-M002-M009" Length="3" NumOfVariations="8" Consistency="1" ID="50160154">
+    <Variation Label="NoAnnotation" Form="M001-M017-M002-M017-M009" Count="6" StartTimes="15:04:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M002-M017-M009-M018-M001" Count="3" StartTimes="15:04:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M017-M002-M009-M002-M009" Count="5" StartTimes="15:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M018-M002-M017-M009-M002" Count="4" StartTimes="15:04:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M009-M007-M003-M001-M002" Count="6" StartTimes="22:08:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M002-M009-M002-M009-M017" Count="3" StartTimes="15:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M002-M009-M017-M002-M018" Count="5" StartTimes="15:00:00" Objective="0" MinAcceptableObjective="0" />
+    <Variation Label="NoAnnotation" Form="M009-M002-M009-M017-M002" Count="4" StartTimes="15:00:00" Objective="0" MinAcceptableObjective="0" />
+  </Pattern>
+  <Pattern Label="Taking_Medication" Duration="1.36" StartTimes="09:28:00-21:32:00" Objective="0.77" TotalCount="261" CoreSensorForm="M003-D027" Length="2" NumOfVariations="11" Consistency="0.9090909" ID="2399524">
+    <Variation Label="Taking_Medication" Form="M015-M003-D027-M003-D027" Count="45" StartTimes="15:16:00-21:04:00" Objective="0.07867133" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M015-D027-M003-D027-M003" Count="38" StartTimes="17:04:00-21:48:00" Objective="0.06643356" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M003-D027-M003-D027-M003" Count="30" StartTimes="09:16:00" Objective="0.05244755" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="D027-M003-D027-M003-M015" Count="44" StartTimes="15:48:00-21:40:00" Objective="0.07692308" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="D027-M003-D027-M015-M003" Count="13" StartTimes="12:36:00-21:08:00" Objective="0.02272727" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M003-D027-M003-D027-M015" Count="21" StartTimes="07:20:00-15:16:00-20:56:00" Objective="0.03671329" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M007-M015-M003-D027-M003" Count="14" StartTimes="06:56:00-20:52:00" Objective="0.02447552" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M003-D027-M003-M015-M003" Count="14" StartTimes="21:40:00" Objective="0.02447552" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Meal_Preparation" Form="D027-M003-M015-M002-M015" Count="15" StartTimes="11:36:00-22:04:00" Objective="0.02545892" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M003-D027-M003-M015-M002" Count="17" StartTimes="11:36:00-21:52:00" Objective="0.02972028" MinAcceptableObjective="0.02142857" />
+    <Variation Label="Taking_Medication" Form="M001-M015-D027-M003-D027" Count="10" StartTimes="11:36:00-22:12:00" Objective="0.01748252" MinAcceptableObjective="0.02142857" />
+  </Pattern>
+</Patterns>
